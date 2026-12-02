@@ -6,6 +6,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.3.0] - 2026-12-02
+
+### Added (`SOVEREIGN-CHANGELOG-E2E-01`)
+- **Unified `sovereign-telemetry` SST Integration**:
+  - Wired unified `sovereign-telemetry` SST engine into `talos-core` and outpost tunnel telemetry.
+  - Published stripped static Musl `x86_64` binary dual-signed under `4E428019A109578B`.
+
+---
+
 ## [0.2.0] - 2026-11-07
 
 ### Architectural Ground-Floor Rebuild (`SOVEREIGN-CHANGELOG-E2E-01`)

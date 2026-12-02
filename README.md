@@ -3,7 +3,7 @@
 > **Headless Zero-Inbound Outpost Sentinel & Yamux-Multiplexed Remote Tunnel Bridge**  
 > *Zero cloud dependencies • Pure safe Rust • Musl static standalone binary • 100% Adversarial TDD Tested*
 
-[![Release](https://img.shields.io/badge/Release-v0.2.0-brightgreen.svg)](https://github.com/rmediatech/talos-dist/releases/tag/v0.2.0)
+[![Release](https://img.shields.io/badge/Release-v0.3.0-brightgreen.svg)](https://github.com/rmediatech/talos-dist/releases/tag/v0.3.0)
 [![Sovereign Lineage: 4E428019A109578B](https://img.shields.io/badge/lineage-4E428019A109578B-00e5ff.svg)](https://rmediatech.com)
 [![Standard: SOVEREIGN-SIBLING-01](https://img.shields.io/badge/standard-SOVEREIGN--SIBLING--01-green.svg)](https://rmediatech.com)
 [![Downloads](https://img.shields.io/badge/Downloads-rmediatech.com%2Fdownloads-blue.svg)](https://rmediatech.com/downloads)
@@ -40,7 +40,7 @@ Verified standalone binaries are distributed directly through the **[RMediaTech 
 
 | Platform | Architecture | Checksum (SHA-256) | Vault Download |
 | :--- | :--- | :--- | :--- |
-| **Linux (Static Musl)** | `x86_64` | `dcd9b3fb4cdb3fa35a7e8cd0fd9eb2a39cad89759172bad6307424e7a5275133` | [Download (2.0 MB)](https://rmediatech.com/bin/talos) |
+| **Linux (Static Musl)** | `x86_64` | `c4786083ab743f00f4bb244571644eea03d7362c100d91d3d3ee7990eea7f9dd` | [Download (1.6 MB)](https://rmediatech.com/bin/talos) |
 
 ### 1-Click Stream Download & Installation
 ```bash
