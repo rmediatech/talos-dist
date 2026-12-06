@@ -49,4 +49,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Multi-tenant vanity subdomain reserved denylist and sliding token-bucket rate limits.
 - **Sovereign Fleet Moat**:
   - Embedded nano-signature binary watermarking for non-repudiation and instant remote killswitch.
-  - Integration with `cerberus` (in-memory `mlock` key custody), `myrmidon` (BLAKE3 FIM anti-tamper), and `sovereign-ledger` (SHA-256 Merkle chain).
+  - Integration with in-memory `mlock` key custody, BLAKE3 FIM anti-tamper, and `sovereign-ledger` (SHA-256 Merkle chain).
