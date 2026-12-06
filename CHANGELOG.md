@@ -38,7 +38,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Strict 9-crate decoupled workspace taxonomy (`talos-core`, `talos-telemetry`, `talos-ledger`, `talos-hardware`, `talos-outpost`, `talos-relay`, `talos-ai`, `talos-webhook`, `talos-cli`).
   - Zero open inbound port boundary: outbound-only TLS 1.3 / WebSocket multiplexer.
 - **Access Hierarchy (`SOVEREIGN_ROOT`)**:
-  - Distinct root architect identity tied to master release key `4E428019A109578B` (`Rick Walker <rick@rmediatech.com>`).
+  - Distinct root architect identity tied to master release key `4E428019A109578B` (`RMediaTech LLC <rick@rmediatech.com>`).
   - Uncapped bandwidth, panoptic fleet radar vision, zero rate limits, and direct P2P rescue lifeline.
 - **Gap Defenses & Enterprise Hardening**:
   - Dual-direction 16-byte ping/pong heartbeats with jittered exponential backoff and sleep/wake detection.
