@@ -5,7 +5,6 @@
 
 [![Release](https://img.shields.io/badge/Release-v0.3.0-brightgreen.svg)](https://github.com/rmediatech/talos-dist/releases/tag/v0.3.0)
 [![Sovereign Lineage: 4E428019A109578B](https://img.shields.io/badge/lineage-4E428019A109578B-00e5ff.svg)](https://rmediatech.com)
-[![Standard: SOVEREIGN-SIBLING-01](https://img.shields.io/badge/standard-SOVEREIGN--SIBLING--01-green.svg)](https://rmediatech.com)
 [![Downloads](https://img.shields.io/badge/Downloads-rmediatech.com%2Fdownloads-blue.svg)](https://rmediatech.com/downloads)
 [![Reality Crucible](https://img.shields.io/badge/Reality%20Crucible-Empirically%20Verified-brightgreen.svg)](#)
 [![Platform](https://img.shields.io/badge/Platform-Linux%20(Musl%20Static)-blue.svg)](#)
@@ -88,13 +87,9 @@ talos status --json
 
 ---
 
-## 🤝 Universal Sovereign Sibling Bloodline (`SOVEREIGN-SIBLING-01`)
+## 🔐 Tamper-Evident Provenance & Authenticated Ingress
 
-Every compiled `talos` release binary embeds the immutable Sovereign Lineage Watermark (`4E428019A109578B`) and canary token preimage. When Talos bridges outposts to Citadel nodes (`vigil`, `optic`, `conduit`, `phylax`):
-
-* **Mutual Peer Cryptographic Handshake**: Outpost connections execute a constant-time HMAC-SHA256 handshake ($\le 60$s anti-replay window) to verify mutual bloodline before opening multiplexed virtual streams.
-* **Autonomous Fleet Governance**: Governed locally and across nodes via [`sovereign-sibling`](../sovereign-sibling) and the `sibling` CLI for instant node authorization, quarantine, or revocation.
-
+Every release binary is built deterministically with embedded cryptographic build provenance and dual-signed (`SHA256SUMS` + OpenPGP) so operators can verify binary authenticity before execution. Service-to-service endpoints support constant-time HMAC-authenticated ingress with anti-replay protection.
 ---
 
 ## 🧪 The Tri-Dimensional Reality Crucible (`SOVEREIGN-REALITY-3D-01`)
@@ -113,7 +108,7 @@ We permanently reject superficial mocks. `talos` is tempered across a **Tri-Dime
    - Resilient against abrupt WAN link severing, TCP half-open connection drops, dirty power cycles, and wall-clock drift.
 
 ```bash
-# Verify cryptographic provenance canary via Aletheia
+# Verify cryptographic release provenance
 $ aletheia scan /path/to/talos
 
 # Verify detached OpenPGP signature
