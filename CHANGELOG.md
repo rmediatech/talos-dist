@@ -11,7 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added (`SOVEREIGN-CHANGELOG-E2E-01`)
 - **Unified `sovereign-telemetry` SST Integration**:
   - Wired unified `sovereign-telemetry` SST engine into `talos-core` and outpost tunnel telemetry.
-  - Published stripped static Musl `x86_64` binary dual-signed under `4E428019A109578B`.
+  - Published stripped static Linux `x86_64` binary dual-signed under `4E428019A109578B`.
 
 ---
 
@@ -26,7 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
     2. Engineered `YamuxStreamMultiplexer` (`SOVEREIGN-YAMUX-FLOW-01`) in `talos-relay` with bounded concurrent stream slots (`max_streams`), per-stream send/receive flow-control windows (`DEFAULT_INITIAL_WINDOW = 256 KiB`), backpressure enforcement (`RelayError::FlowWindowExhausted`), and `16 MiB` window replenishment clamping.
     3. Hardened `SubdomainValidator::validate` to enforce strict RFC 1035 label syntax (`1..=63` ASCII lowercase alphanumeric/hyphen bytes, no leading/trailing hyphens) and reject Punycode `xn--` homograph prefixes.
     4. Added `parse_ai_stream_chunk` in `talos-ai` for bounded (`<= 64 KiB`) zero-buffer token extraction from Ollama NDJSON and OpenAI/vLLM SSE streams.
-  - **Empirical Verification**: Verified via `crates/talos-cli/tests/adversarial_multiplexer_and_evasion_tests.rs` against chained/obfuscated shell injection vectors, Yamux window exhaustion, and Punycode subdomain hijacking.
+  - **Empirical Verification**: Verified via `internal adversarial test suite` against chained/obfuscated shell injection vectors, Yamux window exhaustion, and Punycode subdomain hijacking.
 
 ---
 
@@ -35,7 +35,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### 🚀 Added
 - **Core Architecture & OJP Foundation**:
   - Unified clean-slate successor to `conduit`, `forgetunnel`, and `sentry-edge`.
-  - Strict 9-crate decoupled workspace taxonomy (`talos-core`, `talos-telemetry`, `talos-ledger`, `talos-hardware`, `talos-outpost`, `talos-relay`, `talos-ai`, `talos-webhook`, `talos-cli`).
+  - Strict 9-module decoupled workspace taxonomy (`talos-core`, `talos-telemetry`, `talos-ledger`, `talos-hardware`, `talos-outpost`, `talos-relay`, `talos-ai`, `talos-webhook`, `talos-cli`).
   - Zero open inbound port boundary: outbound-only TLS 1.3 / WebSocket multiplexer.
 - **Access Hierarchy (`SOVEREIGN_ROOT`)**:
   - Distinct root architect identity tied to master release key `4E428019A109578B` (`RMediaTech LLC <rick@rmediatech.com>`).

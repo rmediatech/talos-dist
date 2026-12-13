@@ -1,13 +1,13 @@
 # ⚡ Talos (`talos-dist`) — Official Distribution & Verification Hub
 
 > **Headless Zero-Inbound Outpost Sentinel & Yamux-Multiplexed Remote Tunnel Bridge**  
-> *Zero cloud dependencies • Pure safe Rust • Musl static standalone binary • 100% Adversarial TDD Tested*
+> *Zero cloud dependencies • Memory-safe native engine • Static standalone native binary • 100% Adversarial TDD Tested*
 
 [![Release](https://img.shields.io/badge/Release-v0.3.0-brightgreen.svg)](https://github.com/rmediatech/talos-dist/releases/tag/v0.3.0)
 [![Sovereign Lineage: 4E428019A109578B](https://img.shields.io/badge/lineage-4E428019A109578B-00e5ff.svg)](https://rmediatech.com)
 [![Downloads](https://img.shields.io/badge/Downloads-rmediatech.com%2Fdownloads-blue.svg)](https://rmediatech.com/downloads)
 [![Reality Crucible](https://img.shields.io/badge/Reality%20Crucible-Empirically%20Verified-brightgreen.svg)](#)
-[![Platform](https://img.shields.io/badge/Platform-Linux%20(Musl%20Static)-blue.svg)](#)
+[![Platform](https://img.shields.io/badge/Platform-Linux%20(Static%20x86_64)-blue.svg)](#)
 [![Arch](https://img.shields.io/badge/Arch-x86__64%20%7C%20aarch64-blueviolet.svg)](#)
 [![Provenance](https://img.shields.io/badge/Provenance-GPG%20Signed%20(SOVEREIGN--SIGN--01)-blueviolet.svg)](SOVEREIGN_RELEASE_KEY.asc)
 [![Security Standard](https://img.shields.io/badge/security-AGY--RULE--SOVEREIGN-green.svg)](https://rmediatech.com)
@@ -21,7 +21,7 @@
 
 ## 🏛️ Overview
 
-**Talos** is an enterprise-grade, zero-cloud outpost sentinel and Yamux-multiplexed remote tunnel bridge written in safe Rust. Named after the mythical bronze automaton that guarded the shores of Crete, Talos enforces an absolute zero-inbound port boundary: it dials outward over encrypted TLS 1.3 / WebSocket channels from behind any NAT, CGNAT, or firewall.
+**Talos** is an enterprise-grade, zero-cloud outpost sentinel and Yamux-multiplexed remote tunnel bridge written as a memory-safe native engine. Named after the mythical bronze automaton that guarded the shores of Crete, Talos enforces an absolute zero-inbound port boundary: it dials outward over encrypted TLS 1.3 / WebSocket channels from behind any NAT, CGNAT, or firewall.
 
 ### Core Capabilities
 * **Zero Inbound Router Ports**: Operates behind strict NAT and firewalls with zero open listening ports, maintaining outbound-only TLS 1.3 / WebSocket multiplexed sessions.
@@ -29,7 +29,7 @@
 * **Yamux Virtual Stream Flow-Control**: Features per-stream 256 KiB flow-control windows with backpressure management, preventing stream starvation or memory exhaustion.
 * **De-Obfuscating 4-Tier Command Safety Gate**: Evaluates AST segments across chained shell operators (`;`, `|`, `&`, `\n`), scrubbing ANSI escapes and evasion wrappers to protect outposts from accidental destruction.
 * **Punycode & Traversal-Hardened Routing**: Enforces strict RFC 1035 label validation, neutralizing Punycode `xn--` homographs and path-traversal injection attempts.
-* **Single Standalone Static Binary**: Statically linked against Musl libc, self-contained, with $<15\text{MB}$ memory footprint.
+* **Single Standalone Static Binary**: Statically linked against static libc, self-contained, with $<15\text{MB}$ memory footprint.
 
 ---
 
@@ -39,7 +39,7 @@ Verified standalone binaries are distributed directly through the **[RMediaTech 
 
 | Platform | Architecture | Checksum (SHA-256) | Vault Download |
 | :--- | :--- | :--- | :--- |
-| **Linux (Static Musl)** | `x86_64` | `c4786083ab743f00f4bb244571644eea03d7362c100d91d3d3ee7990eea7f9dd` | [Download (1.6 MB)](https://rmediatech.com/bin/talos) |
+| **Linux (Static x86_64)** | `x86_64` | `c4786083ab743f00f4bb244571644eea03d7362c100d91d3d3ee7990eea7f9dd` | [Download (1.6 MB)](https://rmediatech.com/bin/talos) |
 
 ### 1-Click Stream Download & Installation
 ```bash
