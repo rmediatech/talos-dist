@@ -26,7 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
     2. Engineered `YamuxStreamMultiplexer` (`SOVEREIGN-YAMUX-FLOW-01`) in `talos-relay` with bounded concurrent stream slots (`max_streams`), per-stream send/receive flow-control windows (`DEFAULT_INITIAL_WINDOW = 256 KiB`), backpressure enforcement (`RelayError::FlowWindowExhausted`), and `16 MiB` window replenishment clamping.
     3. Hardened `SubdomainValidator::validate` to enforce strict RFC 1035 label syntax (`1..=63` ASCII lowercase alphanumeric/hyphen bytes, no leading/trailing hyphens) and reject Punycode `xn--` homograph prefixes.
     4. Added `parse_ai_stream_chunk` in `talos-ai` for bounded (`<= 64 KiB`) zero-buffer token extraction from Ollama NDJSON and OpenAI/vLLM SSE streams.
-  - **Empirical Verification**: Verified via `internal adversarial test suite` against chained/obfuscated shell injection vectors, Yamux window exhaustion, and Punycode subdomain hijacking.
+  - **Empirical Verification**: Verified via the adversarial security test suite against chained/obfuscated shell injection vectors, Yamux window exhaustion, and Punycode subdomain hijacking.
 
 ---
 
