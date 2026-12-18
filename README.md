@@ -3,7 +3,7 @@
 > **Headless Zero-Inbound Outpost Sentinel & Yamux-Multiplexed Remote Tunnel Bridge**  
 > *Zero cloud dependencies • Memory-safe native engine • Static standalone native binary • 100% Adversarial TDD Tested*
 
-[![Release](https://img.shields.io/badge/Release-v0.3.0-brightgreen.svg)](https://github.com/rmediatech/talos-dist/releases/tag/v0.3.0)
+[![Release](https://img.shields.io/badge/Release-v0.3.1-brightgreen.svg)](https://github.com/rmediatech/talos-dist/releases/tag/v0.3.1)
 [![Sovereign Lineage: 4E428019A109578B](https://img.shields.io/badge/lineage-4E428019A109578B-00e5ff.svg)](https://rmediatech.com)
 [![Downloads](https://img.shields.io/badge/Downloads-rmediatech.com%2Fdownloads-blue.svg)](https://rmediatech.com/downloads)
 [![Reality Crucible](https://img.shields.io/badge/Reality%20Crucible-Empirically%20Verified-brightgreen.svg)](#)

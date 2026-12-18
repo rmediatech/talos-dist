@@ -6,6 +6,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+
+## [0.3.1] - 2026-12-17
+
+- **Sovereign PAL Integration:** Integrated sovereign-pal substrate into talos-outpost; dual-signed musl Linux binaries.
+
 ## [0.3.0] - 2026-12-02
 
 ### Added (`SOVEREIGN-CHANGELOG-E2E-01`)
